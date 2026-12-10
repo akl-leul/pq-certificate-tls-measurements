@@ -1,0 +1,11 @@
+{
+ "kernel": "6.6.87.2-microsoft-standard-WSL2",
+ "python": "3.12.3",
+ "date": "2026-12-10 12:56:04",
+ "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+ "cc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+ "cpu": "model name\t: 13th Gen Intel(R) Core(TM) i7-13700H",
+ "congestion": "cubic",
+ "rate_mbit": 50,
+ "body_bytes": 1024
+}
